@@ -1,10 +1,12 @@
 # Conquer - Risk Remake
 
-Conquer is a remake of the famous board game "Risk". Play gainst bots or other players.
+https://github.com/user-attachments/assets/efe820c0-01a5-4987-93fd-ea3e746629a6
+
+Conquer is a remake of the famous board game "Risk". Play against bots or other players.
 
 ## Install
 
-Download `conquer.apk` on your phone or build it from scratch with flutter toolkit from source code in `code/` folder.
+Download `conquer.apk` on your phone or build it from scratch with the Flutter toolkit from source code in the `code/` folder.
 
 ## Authors
 
@@ -24,7 +26,7 @@ Download `conquer.apk` on your phone or build it from scratch with flutter toolk
 
 - DevTools: <https://youtu.be/_EYk-E29edo>
 - Logging (instead of prints): <https://docs.flutter.dev/testing/code-debugging#add-logging-to-your-application>
-- States management: <https://riverpod.dev/> (Or Provider? But Riverpod seems more modern and complete)
+- State management: <https://riverpod.dev/> (Or Provider? But Riverpod seems more modern and complete)
 - DevTools: <https://docs.flutter.dev/tools/devtools>
 
 #### Commands
@@ -32,10 +34,10 @@ Download `conquer.apk` on your phone or build it from scratch with flutter toolk
 - Run natively: `flutter run`
 - Run on the web: `flutter run -d chrome`
 - Run on a VM: `flutter run -d emulator-xxxx`
-- Run on a an Android device (connected in USB): `flutter run -d <device_id>`
+- Run on an Android device (connected in USB): `flutter run -d <device_id>`
   - See [this page](https://medium.com/@fyattani/how-to-set-up-your-physical-device-to-run-your-flutter-project-in-vscode-019a5fc7b71e) to enable development on your Android device.
 - Check available devices: `flutter devices`
 - Add `--release` for release mode
 
-- Build apk: `flutter build apk --target-platform=android-arm64`
+- Build APK: `flutter build apk --target-platform=android-arm64`
 - Add `--analyze-size` to analyze it with DevTools
